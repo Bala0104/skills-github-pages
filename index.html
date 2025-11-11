@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevate Africa</title>
+    <style>
+/* Basic styling for Elevate Africa site */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+}
+header {
+    background: #222;
+    color: white;
+    padding: 1rem;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+nav li {
+    margin-right: 1rem;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+}
+.hero {
+    background: #f2f2f2;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+.hero h1 {
+    margin-bottom: 0.5rem;
+}
+section {
+    padding: 2rem 1rem;
+}
+.cta {
+    margin-top: 1rem;
+}
+button {
+    background: #007bff;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+button:hover {
+    background: #0056b3;
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+    nav li {
+        margin-bottom: 0.5rem;
+    }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#legal">Legal</a></li>
+                <li><a href="#healthcare">Healthcare</a></li>
+                <li><a href="#smes">SMEs & Startups</a></li>
+                <li><a href="#platform">Platform & APIs</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Elevate Africa</h1>
+        <p>AI solutions designed for Africa's growth and innovation.</p>
+    </div>
+
+    <section id="education">
+        <h2>AI for Education</h2>
+        <p>Revolutionizing African classrooms with GPT-powered automation</p>
+        <ul>
+            <li>AI School Manager</li>
+            <li>Xaminer</li>
+            <li>AI Marker</li>
+            <li>LessonPlan Bot</li>
+        </ul>
+        <div class="cta">
+            <button data-message="Explore Tools">Explore Tools</button>
+            <button data-message="Book a Demo">Book a Demo</button>
+            <button data-message="Start Free Trial">Start Free Trial</button>
+        </div>
+    </section>
+
+    <section id="legal">
+        <h2>AI for Legal Services</h2>
+        <p>Empowering justice systems with AI assistants</p>
+        <ul>
+            <li>JusticeBot</li>
+            <li>CaseDigest AI</li>
+            <li>EvidenceBot</li>
+        </ul>
+        <div class="cta">
+            <button data-message="Try JusticeBot">Try JusticeBot</button>
+            <button data-message="Request Pilot">Request Pilot</button>
+        </div>
+    </section>
+
+    <section id="healthcare">
+        <h2>AI in Healthcare</h2>
+        <p>Support diagnostics, documentation, public outreach</p>
+        <ul>
+            <li>HealthGPT</li>
+            <li>TriageBot</li>
+            <li>Symptom Checker</li>
+        </ul>
+        <h3>Use Cases</h3>
+        <ul>
+            <li>Clinics</li>
+            <li>Community Health</li>
+            <li>Hospitals</li>
+        </ul>
+        <div class="cta">
+            <button data-message="Try HealthGPT">Try HealthGPT</button>
+            <button data-message="Partner with Us">Partner with Us</button>
+        </div>
+    </section>
+
+    <section id="smes">
+        <h2>AI for Business Growth</h2>
+        <p>Launch, scale, automate with AI agents</p>
+        <ul>
+            <li>BizPlanBot</li>
+            <li>AI Copywriter</li>
+            <li>ClientBot</li>
+        </ul>
+        <h3>Industries</h3>
+        <ul>
+            <li>Retail</li>
+            <li>Creators</li>
+            <li>Agriculture</li>
+        </ul>
+        <div class="cta">
+            <button data-message="Build Your First Bot">Build Your First Bot</button>
+            <button data-message="Get Toolkit">Get Toolkit</button>
+        </div>
+    </section>
+
+    <section id="platform">
+        <h2>ElevateAPI Platform</h2>
+        <p>Deploy and scale AI agents with enterprise-ready APIs</p>
+        <ul>
+            <li>Developer SDKs</li>
+            <li>Playground</li>
+            <li>API Key Generator</li>
+        </ul>
+        <h3>Guides</h3>
+        <ul>
+            <li>Zapier</li>
+            <li>Supabase</li>
+            <li>FlutterFlow</li>
+        </ul>
+        <div class="cta">
+            <button data-message="See Docs">See Docs</button>
+            <button data-message="Start Building">Start Building</button>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2024 Elevate Africa
+    </footer>
+    <script>
+// Simple JS for demo purposes
+function showAlert(message) {
+    alert(message);
+}
+
+// Example: attach click to all buttons with data-message attribute
+window.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('button[data-message]').forEach(btn => {
+        btn.addEventListener('click', () => showAlert(btn.dataset.message));
+    });
+});
+    </script>
+</body>
+</html>
